@@ -1,4 +1,4 @@
-FESTIVAL "DÍA DEL NIÑO      SHOW DE PAYASOS
+    SHOW DE PAYASOS
 ![]( https://i.ytimg.com/vi/0IoD1T-6I68/maxresdefault.jpg)
 
 JUEGOS
